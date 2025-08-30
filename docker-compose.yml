@@ -1,0 +1,16 @@
+services:
+
+  mirror:
+    image: buddyspencer/gickup:latest
+    volumes:
+      - ${PWD}/git-mirror/conf.yml:/gickup/conf.yml
+      - ${PWD}/git:/git
+    command: ["/gickup/conf.yml"]
+
+  git-backend:
+    build: ./git-backend
+    image: git-backend
+    volumes:
+      - ${PWD}/git/github.com:/git
+    ports:
+      - 8080:80

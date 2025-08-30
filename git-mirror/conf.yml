@@ -1,0 +1,49 @@
+source:
+  any:
+    - url: https://github.com/EdgeTX/edgetx.git
+      username: EdgeTX
+
+    - url: https://github.com/EdgeTX/libopenui.git
+      username: EdgeTX
+
+    - url: https://github.com/EdgeTX/lvgl.git
+      username: EdgeTX
+
+    - url: https://github.com/EdgeTX/cloudbuild.git
+      username: EdgeTX
+
+    - url: https://github.com/FreeRTOS/FreeRTOS-Kernel-Community-Supported-Ports.git
+      username: FreeRTOS
+
+    - url: https://github.com/FreeRTOS/FreeRTOS-Kernel-Partner-Supported-Ports.git
+      username: FreeRTOS
+
+    - url: https://github.com/FreeRTOS/FreeRTOS-Kernel.git
+      username: FreeRTOS
+
+    - url: https://github.com/adfernandes/segger-rtt.git
+      username: adfernandes
+
+    - url: https://github.com/jbeder/yaml-cpp.git
+      username: jbeder
+
+    - url: https://github.com/microsoft/uf2.git
+      username: microsoft
+
+    - url: https://github.com/nothings/stb.git
+      username: nothings
+
+    - url: https://github.com/raphaelcoeffic/AccessDenied.git
+      username: raphaelcoeffic
+
+    - url: https://github.com/signal11/hidapi
+      username: signal11
+
+destination:
+  local:
+    - path: /git
+      structured: true
+      bare: true
+      mirror: true
+
+cron: "*/5 * * * *"
